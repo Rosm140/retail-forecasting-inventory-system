@@ -160,13 +160,10 @@ uvicorn app.api:app --reload
 
 ## 📸 Screenshots
 
-
-
-```
 ![Dashboard](images/dashboard1.png)
+
 ![Inventory](images/dashboard2.png)
 
-```
 
 ---
 
