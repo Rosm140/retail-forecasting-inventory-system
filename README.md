@@ -197,7 +197,7 @@ uvicorn app.api:app --reload
 
 ## 👨‍💻 Author
 
-**Rohit Mahadane**
+**Rohit Mahadhane**
 
 * Data Science & Analytics Enthusiast
 * Passionate about solving real-world business problems
