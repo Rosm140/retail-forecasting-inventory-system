@@ -160,12 +160,12 @@ uvicorn app.api:app --reload
 
 ## 📸 Screenshots
 
-> *(Add your screenshots inside `/images` folder)*
+
 
 ```
-images/dashboard.png
-images/sales_trend.png
-images/inventory.png
+![Dashboard](images/dashboard1.png)
+![Inventory](images/dashboard2.png)
+
 ```
 
 ---
